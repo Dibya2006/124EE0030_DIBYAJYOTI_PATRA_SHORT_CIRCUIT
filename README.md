@@ -35,6 +35,3 @@ Green (5s) → Yellow (2s) → Red (5s) → repeat
 1. Open the Tinkercad project link (add yours here).
 2. Click **Start Simulation**.
 3. Observe the LED sequence.
-
-## Simulation
-![Circuit screenshot](circuit.png)
